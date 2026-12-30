@@ -1,0 +1,824 @@
+[
+  {
+    "term": "A2A (Agent2Agent)",
+    "definition": "A2A is an open standard for communication and interoperability between independent AI agents, so agents built by different vendors can work together.",
+    "level": "basic",
+    "anchor": "term-a2a-agent2agent"
+  },
+  {
+    "term": "Address (crypto)",
+    "definition": "A public address tells others where to send cryptocurrency, much like an account number for receiving money. Sharing it does not give someone control of your funds.",
+    "level": "basic",
+    "anchor": "term-address-crypto"
+  },
+  {
+    "term": "Agent Card",
+    "definition": "An Agent Card is a public profile describing what an A2A agent can do and how to contact it. Think of it as a digital business card.",
+    "level": "basic",
+    "anchor": "term-agent-card"
+  },
+  {
+    "term": "Agentic commerce",
+    "definition": "Agentic commerce is buying and selling carried out with the help of AI agents acting for people or businesses.",
+    "level": "basic",
+    "anchor": "term-agentic-commerce"
+  },
+  {
+    "term": "AI agent",
+    "definition": "An AI agent is software that can take steps toward a goal, often by using tools or talking to other services. An AI model produces responses; an agent uses a model to help decide what to do next.",
+    "level": "basic",
+    "anchor": "term-ai-agent"
+  },
+  {
+    "term": "AI model",
+    "definition": "An AI model is a program trained on many examples to recognize patterns and produce answers, such as text or images. It is like an assistant that answers questions; an AI agent uses a model to help carry out a task step by step.",
+    "level": "basic",
+    "anchor": "term-ai-model"
+  },
+  {
+    "term": "API",
+    "definition": "An API (application programming interface) is a set of rules that lets one program ask another for information or actions. It is like a menu that tells software what it can order.",
+    "level": "basic",
+    "anchor": "term-api"
+  },
+  {
+    "term": "Bandwidth",
+    "definition": "Bandwidth describes how much data a network connection can carry. Hosting providers may also charge for the amount of data transferred.",
+    "level": "basic",
+    "anchor": "term-bandwidth"
+  },
+  {
+    "term": "Blockchain",
+    "definition": "A blockchain is a shared record kept by many computers. New records are added in groups, like numbered pages in a shared ledger, making earlier records very hard to change.",
+    "level": "basic",
+    "anchor": "term-blockchain"
+  },
+  {
+    "term": "Bot / crawler",
+    "definition": "A bot is software that performs tasks automatically. A crawler is a bot that visits web pages to collect or index their content.",
+    "level": "basic",
+    "anchor": "term-bot-crawler"
+  },
+  {
+    "term": "Carbon intensity",
+    "definition": "Carbon intensity is the amount of greenhouse gas emitted for each unit of electricity, usually measured in grams per kilowatt-hour.",
+    "level": "basic",
+    "anchor": "term-carbon-intensity"
+  },
+  {
+    "term": "Card network",
+    "definition": "A card network connects the businesses and banks involved in paying by card. Visa and Mastercard are examples.",
+    "level": "basic",
+    "anchor": "term-card-network"
+  },
+  {
+    "term": "Client and server",
+    "definition": "A client is a program that sends a request, and a server is a program that answers it. In a restaurant, the diner orders and the kitchen provides the meal.",
+    "level": "basic",
+    "anchor": "term-client-and-server"
+  },
+  {
+    "term": "CO2 and CO2e",
+    "definition": "CO2 is carbon dioxide. CO2e expresses different greenhouse gases as an equivalent amount of carbon dioxide, based on their warming effect.",
+    "level": "basic",
+    "anchor": "term-co2-and-co2e"
+  },
+  {
+    "term": "Crypto wallet",
+    "definition": "A crypto wallet is software or a device that manages the keys used to receive and send cryptocurrency. The money itself is recorded on the blockchain.",
+    "level": "basic",
+    "anchor": "term-crypto-wallet"
+  },
+  {
+    "term": "Cryptocurrency",
+    "definition": "Cryptocurrency is a form of digital money whose transfers are recorded in a shared record kept by many computers. Its market value can rise or fall.",
+    "level": "basic",
+    "anchor": "term-cryptocurrency"
+  },
+  {
+    "term": "Discovery / x402 Bazaar",
+    "definition": "Discovery is how an agent finds services and learns how to use them. The x402 Bazaar is a directory of paid services that agents can search.",
+    "level": "basic",
+    "anchor": "term-discovery-x402-bazaar"
+  },
+  {
+    "term": "Endpoint",
+    "definition": "An endpoint is a specific address where a service accepts requests, like one counter in a large office.",
+    "level": "basic",
+    "anchor": "term-endpoint"
+  },
+  {
+    "term": "Facilitator",
+    "definition": "In x402, a facilitator is an optional service that verifies a buyer's payment payload and settles the payment on the blockchain for the seller. A seller can also verify and settle payments itself. 91: x402 facilitator docs",
+    "level": "basic",
+    "anchor": "term-facilitator"
+  },
+  {
+    "term": "Fees",
+    "definition": "A fee is an amount charged for handling a payment or providing a service. It may be separate from the price of what you buy.",
+    "level": "basic",
+    "anchor": "term-fees"
+  },
+  {
+    "term": "HTTP",
+    "definition": "HTTP is the set of rules browsers, apps and websites use to ask for and send information. It is like a standard way to place an order and receive a reply.",
+    "level": "basic",
+    "anchor": "term-http"
+  },
+  {
+    "term": "HTTP 402",
+    "definition": "HTTP 402 means \"Payment Required\". A seller's server can return this response to explain how the buyer should pay.",
+    "level": "basic",
+    "anchor": "term-http-402"
+  },
+  {
+    "term": "HTTP 403",
+    "definition": "HTTP 403 means access is forbidden. x403 Harbinger uses this response to tell a client that it needs a grant.",
+    "level": "basic",
+    "anchor": "term-http-403"
+  },
+  {
+    "term": "HTTP status codes",
+    "definition": "An HTTP status code is a three-digit number telling the client what happened with its request. For example, 200 means success, 402 means payment required and 403 means forbidden.",
+    "level": "basic",
+    "anchor": "term-http-status-codes"
+  },
+  {
+    "term": "Kilowatt-hour",
+    "definition": "A kilowatt-hour (kWh) is an amount of energy: using one kilowatt of power for one hour, like the units on an electricity bill.",
+    "level": "basic",
+    "anchor": "term-kilowatt-hour"
+  },
+  {
+    "term": "Merchant of record",
+    "definition": "The merchant of record is the business the customer understands they are buying from. It is responsible for the sale and for helping with issues such as refunds and disputes.",
+    "level": "basic",
+    "anchor": "term-merchant-of-record"
+  },
+  {
+    "term": "Micropayment",
+    "definition": "A micropayment is a very small payment, often a few cents or less, such as paying for one API request.",
+    "level": "basic",
+    "anchor": "term-micropayment"
+  },
+  {
+    "term": "Open source",
+    "definition": "Open-source software comes with a license that lets people use, study, change and share its code under the license's terms.",
+    "level": "basic",
+    "anchor": "term-open-source"
+  },
+  {
+    "term": "Payment processor",
+    "definition": "A payment processor is a service that handles payment messages between a business and the banks or payment networks. Stripe is one example.",
+    "level": "basic",
+    "anchor": "term-payment-processor"
+  },
+  {
+    "term": "Protocol",
+    "definition": "A protocol is a shared set of rules that lets different programs communicate. It is like agreeing on a common language and order for placing a request.",
+    "level": "basic",
+    "anchor": "term-protocol"
+  },
+  {
+    "term": "Settlement",
+    "definition": "Settlement is when a payment is finalized and recorded for its recipient. In x402 it can happen before or after the resource is delivered, depending on the payment flow.",
+    "level": "basic",
+    "anchor": "term-settlement"
+  },
+  {
+    "term": "Specification / standard",
+    "definition": "A specification, or spec, describes how a technology works. A standard is a specification that a group or organization has agreed to adopt, helping different products work together.",
+    "level": "basic",
+    "anchor": "term-specification-standard"
+  },
+  {
+    "term": "Stablecoin",
+    "definition": "A stablecoin is a cryptocurrency designed to keep a steady value, often by tracking a currency such as the US dollar.",
+    "level": "basic",
+    "anchor": "term-stablecoin"
+  },
+  {
+    "term": "Telemetry",
+    "definition": "Telemetry is operational data collected automatically from a running system, such as counts of requests or measurements of resource use.",
+    "level": "basic",
+    "anchor": "term-telemetry"
+  },
+  {
+    "term": "Testnet / mainnet",
+    "definition": "A testnet is a practice blockchain where developers can try payments with test tokens. A mainnet is the live blockchain where transactions use real value.",
+    "level": "basic",
+    "anchor": "term-testnet-mainnet"
+  },
+  {
+    "term": "Transaction",
+    "definition": "A transaction is a recorded action, such as moving money from one person to another. On a blockchain, each transaction has a reference code that lets you look it up.",
+    "level": "basic",
+    "anchor": "term-transaction"
+  },
+  {
+    "term": "USDC",
+    "definition": "USDC is a digital currency issued by Circle and designed to stay equal in value to the US dollar.",
+    "level": "basic",
+    "anchor": "term-usdc"
+  },
+  {
+    "term": "Webhook",
+    "definition": "A webhook is an automatic message one service sends to another service's web address when something happens. It is like getting a delivery notification instead of repeatedly checking the tracking page.",
+    "level": "basic",
+    "anchor": "term-webhook"
+  },
+  {
+    "term": "ACP (Agentic Commerce Protocol)",
+    "definition": "ACP lets AI apps and merchants carry out checkout together. The merchant remains the merchant of record.",
+    "level": "builder",
+    "anchor": "term-acp-agentic-commerce-protocol"
+  },
+  {
+    "term": "ai.txt",
+    "definition": "ai.txt is a name used for files that express preferences about AI use of website content. Spawning's file and a separate IETF draft are different formats.",
+    "level": "builder",
+    "anchor": "term-ai-txt"
+  },
+  {
+    "term": "AIPREF / AI usage preferences",
+    "definition": "AIPREF is the IETF group working on a shared way for publishers to state how they prefer their content to be used by AI.",
+    "level": "builder",
+    "anchor": "term-aipref-ai-usage-preferences"
+  },
+  {
+    "term": "ANP (Agent Network Protocol)",
+    "definition": "ANP is an open-source set of specifications for decentralized identity and communication between agents.",
+    "level": "builder",
+    "anchor": "term-anp-agent-network-protocol"
+  },
+  {
+    "term": "AP2 (Agent Payments Protocol)",
+    "definition": "AP2 records what a user has authorized an agent to buy and pay for, using signed mandates. Another payment method then moves the money.",
+    "level": "builder",
+    "anchor": "term-ap2-agent-payments-protocol"
+  },
+  {
+    "term": "Aperture",
+    "definition": "Aperture is Lightning Labs' server software that sits in front of a web service and charges for access using L402 or MPP.",
+    "level": "builder",
+    "anchor": "term-aperture"
+  },
+  {
+    "term": "Atomic units",
+    "definition": "Atomic units are the smallest whole units of a token. USDC has six decimal places, so one USDC equals 1,000,000 atomic units.",
+    "level": "builder",
+    "anchor": "term-atomic-units"
+  },
+  {
+    "term": "Base",
+    "definition": "Base is a blockchain that works with Ethereum software. Its public test network is Base Sepolia.",
+    "level": "builder",
+    "anchor": "term-base"
+  },
+  {
+    "term": "Bearer credential",
+    "definition": "A bearer credential can be used by whoever possesses it, like a concert ticket that does not check the holder's name. Keep it private.",
+    "level": "builder",
+    "anchor": "term-bearer-credential"
+  },
+  {
+    "term": "CAIP-2",
+    "definition": "CAIP-2 is a common format for naming blockchain networks. For example, eip155:84532 identifies Base Sepolia.",
+    "level": "builder",
+    "anchor": "term-caip-2"
+  },
+  {
+    "term": "Caveat",
+    "definition": "In L402, a caveat is a restriction added to a macaroon, such as an expiry time or a usage limit. Adding restrictions lets a holder pass on more limited access.",
+    "level": "builder",
+    "anchor": "term-caveat"
+  },
+  {
+    "term": "CDP (Coinbase Developer Platform)",
+    "definition": "CDP is Coinbase's set of developer services, including an x402 facilitator, managed wallets and testnet faucets.",
+    "level": "builder",
+    "anchor": "term-cdp-coinbase-developer-platform"
+  },
+  {
+    "term": "Chargeback",
+    "definition": "A chargeback reverses a card payment after the cardholder disputes it through their card issuer. Settled x402 exact and upto payments do not have card-style chargebacks.",
+    "level": "builder",
+    "anchor": "term-chargeback"
+  },
+  {
+    "term": "CLI (command-line interface)",
+    "definition": "A command-line interface lets you run a program by typing commands into a terminal window.",
+    "level": "builder",
+    "anchor": "term-cli-command-line-interface"
+  },
+  {
+    "term": "Cloudflare Monetization Gateway",
+    "definition": "Cloudflare's Monetization Gateway adds x402 payment requirements to web services through Cloudflare's network. It is separate from Pay Per Crawl.",
+    "level": "builder",
+    "anchor": "term-cloudflare-monetization-gateway"
+  },
+  {
+    "term": "Conformance test",
+    "definition": "A conformance test checks whether software follows the rules written in a protocol's specification.",
+    "level": "builder",
+    "anchor": "term-conformance-test"
+  },
+  {
+    "term": "Crawl gate",
+    "definition": "Harbinger's crawl gate controls requests that carry the crawl header on selected catalog paths.",
+    "level": "builder",
+    "anchor": "term-crawl-gate"
+  },
+  {
+    "term": "DID (decentralized identifier)",
+    "definition": "A DID identifies a person, organization or thing without requiring a central identity registry. Its controller can prove control using cryptographic methods.",
+    "level": "builder",
+    "anchor": "term-did-decentralized-identifier"
+  },
+  {
+    "term": "DIF (Decentralized Identity Foundation)",
+    "definition": "The Decentralized Identity Foundation is an organization for decentralized identity work; KYA-OS is maintained within it.",
+    "level": "builder",
+    "anchor": "term-dif-decentralized-identity-foundation"
+  },
+  {
+    "term": "DNS",
+    "definition": "DNS, the Domain Name System, translates website names into the network addresses computers use. It is like a phone book for the internet.",
+    "level": "builder",
+    "anchor": "term-dns"
+  },
+  {
+    "term": "EIP-191",
+    "definition": "EIP-191 defines formats for signing messages with Ethereum accounts. x403 Harbinger uses Ethereum's personal-message signing for its grants.",
+    "level": "builder",
+    "anchor": "term-eip-191"
+  },
+  {
+    "term": "EIP-3009",
+    "definition": "EIP-3009 lets a token holder sign permission for a one-time transfer. Someone else can submit that signed permission to the blockchain.",
+    "level": "builder",
+    "anchor": "term-eip-3009"
+  },
+  {
+    "term": "EIP-712",
+    "definition": "EIP-712 is a standard for signing structured information, such as an amount, recipient and token contract. It also ties the signature to a specific signing context.",
+    "level": "builder",
+    "anchor": "term-eip-712"
+  },
+  {
+    "term": "EOA (externally owned account)",
+    "definition": "An EOA is an Ethereum account controlled directly by a private key, rather than by rules programmed into a smart contract.",
+    "level": "builder",
+    "anchor": "term-eoa-externally-owned-account"
+  },
+  {
+    "term": "ERC-7710",
+    "definition": "ERC-7710 is the smart-account transfer method in x402's exact scheme on EVM, for smart accounts with delegation support. It supports one-time and multi-use payments.",
+    "level": "builder",
+    "anchor": "term-erc-7710"
+  },
+  {
+    "term": "Escrow / auth-capture",
+    "definition": "Escrow holds funds until agreed conditions are met. The x402 auth-capture scheme supports holding a payment and later collecting, canceling or refunding it.",
+    "level": "builder",
+    "anchor": "term-escrow-auth-capture"
+  },
+  {
+    "term": "EVM (Ethereum Virtual Machine)",
+    "definition": "The EVM is the environment that runs smart contracts on Ethereum. EVM-compatible networks, such as Base, use the same kind of accounts and software.",
+    "level": "builder",
+    "anchor": "term-evm-ethereum-virtual-machine"
+  },
+  {
+    "term": "Faucet",
+    "definition": "A faucet gives out free test tokens for a test network. It needs only your public address, never your private key.",
+    "level": "builder",
+    "anchor": "term-faucet"
+  },
+  {
+    "term": "FIDO Alliance",
+    "definition": "The FIDO Alliance is an industry organization that develops open standards. Google contributed AP2 to it, and further standardization is continuing in its working groups.",
+    "level": "builder",
+    "anchor": "term-fido-alliance"
+  },
+  {
+    "term": "Finality",
+    "definition": "Finality means a transaction has become final and is no longer expected to be reversed.",
+    "level": "builder",
+    "anchor": "term-finality"
+  },
+  {
+    "term": "Freemium",
+    "definition": "Freemium is a service model that offers a limited free tier alongside paid features.",
+    "level": "builder",
+    "anchor": "term-freemium"
+  },
+  {
+    "term": "Gas",
+    "definition": "Gas is the fee paid to process transactions and run smart contracts on Ethereum and similar networks. In some x402 payments, the facilitator pays this fee.",
+    "level": "builder",
+    "anchor": "term-gas"
+  },
+  {
+    "term": "Grant (hp2 / hp2.1)",
+    "definition": "An x403 Harbinger grant proves that a subscriber prepaid and authorizes access to a notification watch. hp2.1 includes the watch id in the signed message; legacy hp2 does not.",
+    "level": "builder",
+    "anchor": "term-grant-hp2-hp2-1"
+  },
+  {
+    "term": "h402",
+    "definition": "h402 is BitGPT's payment project, described by its creators as building on x402 with small differences.",
+    "level": "builder",
+    "anchor": "term-h402"
+  },
+  {
+    "term": "Hash",
+    "definition": "A hash is a fixed-size digital fingerprint calculated from data. L402 uses the SHA-256 hash of a secret value to check proof of payment.",
+    "level": "builder",
+    "anchor": "term-hash"
+  },
+  {
+    "term": "HMAC",
+    "definition": "An HMAC is a code made from a message and a shared secret key. It lets the receiver check that the message is authentic and unchanged.",
+    "level": "builder",
+    "anchor": "term-hmac"
+  },
+  {
+    "term": "Hot wallet / hardware wallet",
+    "definition": "A hot wallet keeps signing keys on a connected device or server, while a hardware wallet keeps them on a separate physical device. Use only a small balance in a hot wallet given to an agent.",
+    "level": "builder",
+    "anchor": "term-hot-wallet-hardware-wallet"
+  },
+  {
+    "term": "HTTP headers",
+    "definition": "HTTP headers carry extra information with a web request or response, such as how to pay or proof that payment was made.",
+    "level": "builder",
+    "anchor": "term-http-headers"
+  },
+  {
+    "term": "Idempotency",
+    "definition": "An operation is idempotent if repeating it has the same intended effect as doing it once. This helps when a connection fails and a client retries.",
+    "level": "builder",
+    "anchor": "term-idempotency"
+  },
+  {
+    "term": "Internet-Draft / RFC",
+    "definition": "An Internet-Draft is a working document in the Internet standards process. An RFC is a published document from that process; the IETF is the Internet Engineering Task Force.",
+    "level": "builder",
+    "anchor": "term-internet-draft-rfc"
+  },
+  {
+    "term": "JSON / JSON-RPC",
+    "definition": "JSON is a text format for storing and exchanging structured data. JSON-RPC uses JSON to ask another program to perform an action.",
+    "level": "builder",
+    "anchor": "term-json-json-rpc"
+  },
+  {
+    "term": "JSON canonicalization / Base64",
+    "definition": "Canonicalization rewrites data into one consistent form so that the same information can be checked reliably; JCS (RFC 8785) does this for JSON. Base64 and Base64URL encode data as text characters; they are not encryption.",
+    "level": "builder",
+    "anchor": "term-json-canonicalization-base64"
+  },
+  {
+    "term": "JWT / SD-JWT",
+    "definition": "A JWT (JSON Web Token) packages information into a compact token that can be signed. An SD-JWT lets its holder reveal only selected parts of that information.",
+    "level": "builder",
+    "anchor": "term-jwt-sd-jwt"
+  },
+  {
+    "term": "KYA (Know Your Agent)",
+    "definition": "KYA means identifying an AI agent and checking who it acts for or what authority it has. KYA-OS is one standard for this, maintained within the Decentralized Identity Foundation.",
+    "level": "builder",
+    "anchor": "term-kya-know-your-agent"
+  },
+  {
+    "term": "KYC / KYT / AML",
+    "definition": "KYC (know your customer) checks a customer's identity. KYT (know your transaction) monitors transactions, and both support efforts against money laundering (AML). OFAC is the US Office of Foreign Assets Control, which administers and enforces economic sanctions.",
+    "level": "builder",
+    "anchor": "term-kyc-kyt-aml"
+  },
+  {
+    "term": "L402",
+    "definition": "L402 is Lightning Labs' protocol for charging for web resources. The buyer pays a Lightning invoice and receives a secret that, together with a token, proves access.",
+    "level": "builder",
+    "anchor": "term-l402"
+  },
+  {
+    "term": "Lightning",
+    "definition": "The Lightning Network moves Bitcoin through payment channels between participants, allowing fast payments.",
+    "level": "builder",
+    "anchor": "term-lightning"
+  },
+  {
+    "term": "Lightning invoice (BOLT 11)",
+    "definition": "A Lightning invoice tells a buyer how to pay a Lightning payment. BOLT 11 is a common invoice format used by L402.",
+    "level": "builder",
+    "anchor": "term-lightning-invoice-bolt-11"
+  },
+  {
+    "term": "llms.txt",
+    "definition": "llms.txt is a proposed Markdown file that gives AI tools a concise guide to a website. llms-full.txt is a separate convention for publishing a site's full content together.",
+    "level": "builder",
+    "anchor": "term-llms-txt"
+  },
+  {
+    "term": "Macaroon",
+    "definition": "A macaroon is an access token that can carry restrictions. In L402, the server issues one and the client combines it with proof of payment.",
+    "level": "builder",
+    "anchor": "term-macaroon"
+  },
+  {
+    "term": "Mandate",
+    "definition": "In AP2, a mandate is a signed record of permission for a purchase or payment. It provides evidence of what was approved.",
+    "level": "builder",
+    "anchor": "term-mandate"
+  },
+  {
+    "term": "Mastercard Agent Pay",
+    "definition": "Mastercard Agent Pay lets AI agents pay using tokens that represent a payment card, called agentic tokens. Agent Pay for Machines is aimed at frequent, small payments between machines.",
+    "level": "builder",
+    "anchor": "term-mastercard-agent-pay"
+  },
+  {
+    "term": "MCP (Model Context Protocol)",
+    "definition": "MCP is an open protocol that connects AI applications to tools and information.",
+    "level": "builder",
+    "anchor": "term-mcp-model-context-protocol"
+  },
+  {
+    "term": "MCP Registry",
+    "definition": "The MCP Registry is a public collection of information about MCP servers, mainly used by other directories and marketplaces.",
+    "level": "builder",
+    "anchor": "term-mcp-registry"
+  },
+  {
+    "term": "MCP server",
+    "definition": "An MCP server is a program that makes tools, information or reusable prompts available to an AI application through MCP.",
+    "level": "builder",
+    "anchor": "term-mcp-server"
+  },
+  {
+    "term": "Monitor (Harbinger)",
+    "definition": "In Harbinger, a monitor is one running observation of a watch, from the moment it opens until it fires or ends without a match.",
+    "level": "builder",
+    "anchor": "term-monitor-harbinger"
+  },
+  {
+    "term": "MPP (Machine Payments Protocol)",
+    "definition": "MPP is a protocol co-authored by Tempo and Stripe for requesting payment over HTTP. It can carry several payment methods, including stablecoins, cards and Lightning.",
+    "level": "builder",
+    "anchor": "term-mpp-machine-payments-protocol"
+  },
+  {
+    "term": "Nonce",
+    "definition": "A nonce is a value used once to distinguish one authorization or request from others. Recording used nonces helps prevent repeated payments.",
+    "level": "builder",
+    "anchor": "term-nonce"
+  },
+  {
+    "term": "Offramp",
+    "definition": "An offramp converts cryptocurrency or stablecoins into conventional money or a conventional payment balance.",
+    "level": "builder",
+    "anchor": "term-offramp"
+  },
+  {
+    "term": "OUSD / pathUSD",
+    "definition": "OUSD is a stablecoin used in Stripe's MPP payments on Tempo. Tempo's test faucet provides test OUSD and pathUSD.",
+    "level": "builder",
+    "anchor": "term-ousd-pathusd"
+  },
+  {
+    "term": "Pay Per Crawl",
+    "definition": "Pay Per Crawl is Cloudflare's service for charging crawler operators when they access a publisher's content.",
+    "level": "builder",
+    "anchor": "term-pay-per-crawl"
+  },
+  {
+    "term": "Permit2",
+    "definition": "Permit2 is a token-approval system that x402 can use for tokens that do not support EIP-3009. The buyer first approves Permit2 to spend the token.",
+    "level": "builder",
+    "anchor": "term-permit2"
+  },
+  {
+    "term": "Polling",
+    "definition": "Polling means repeatedly asking a service whether new information is available.",
+    "level": "builder",
+    "anchor": "term-polling"
+  },
+  {
+    "term": "Preimage",
+    "definition": "In L402, the preimage is the secret value a buyer receives after paying a Lightning invoice. The server hashes it to check that the invoice was paid.",
+    "level": "builder",
+    "anchor": "term-preimage"
+  },
+  {
+    "term": "Private key",
+    "definition": "A private key is secret information that allows its holder to sign messages and move cryptocurrency. Never share it; use a public address when someone needs to send you funds.",
+    "level": "builder",
+    "anchor": "term-private-key"
+  },
+  {
+    "term": "Pull request (PR)",
+    "definition": "A pull request is a proposed change to a project's code or documents that others can review before merging it.",
+    "level": "builder",
+    "anchor": "term-pull-request-pr"
+  },
+  {
+    "term": "Quota",
+    "definition": "A quota is the number of uses allowed by a payment or plan. In Harbinger, a fired notification consumes one use.",
+    "level": "builder",
+    "anchor": "term-quota"
+  },
+  {
+    "term": "Refund",
+    "definition": "A refund returns money to the buyer after a payment. For some blockchain payments, the seller must send a separate transaction to refund the buyer.",
+    "level": "builder",
+    "anchor": "term-refund"
+  },
+  {
+    "term": "Regtest",
+    "definition": "Regtest is a private Bitcoin network that developers run locally. Polar is an app for creating and managing local Lightning networks on regtest.",
+    "level": "builder",
+    "anchor": "term-regtest"
+  },
+  {
+    "term": "Replay attack",
+    "definition": "A replay attack happens when someone reuses a previously valid message or payment proof without permission. Nonces and time limits help prevent it.",
+    "level": "builder",
+    "anchor": "term-replay-attack"
+  },
+  {
+    "term": "robots.txt",
+    "definition": "robots.txt is a public file where a website asks crawlers to follow rules about which pages to visit. It is a request, not a technical lock.",
+    "level": "builder",
+    "anchor": "term-robots-txt"
+  },
+  {
+    "term": "RSL (Really Simple Licensing)",
+    "definition": "RSL is a specification for publishing licenses and payment terms for using online content.",
+    "level": "builder",
+    "anchor": "term-rsl-really-simple-licensing"
+  },
+  {
+    "term": "Sandbox",
+    "definition": "A sandbox is a safe practice environment where developers can test software without affecting real customers or spending real money.",
+    "level": "builder",
+    "anchor": "term-sandbox"
+  },
+  {
+    "term": "SDK",
+    "definition": "An SDK (software development kit) is a collection of ready-made code and tools that helps developers use a protocol or service.",
+    "level": "builder",
+    "anchor": "term-sdk"
+  },
+  {
+    "term": "Seed phrase",
+    "definition": "A seed phrase, also called a recovery phrase, is a list of words that can restore a wallet. Anyone who has it can control the wallet, so never share it.",
+    "level": "builder",
+    "anchor": "term-seed-phrase"
+  },
+  {
+    "term": "Shared Payment Token",
+    "definition": "A Shared Payment Token is Stripe's way of giving a seller a limited payment credential without handing over the buyer's full payment details.",
+    "level": "builder",
+    "anchor": "term-shared-payment-token"
+  },
+  {
+    "term": "Signature",
+    "definition": "A digital signature is data created with a private key that shows who approved a message and that the message has not changed.",
+    "level": "builder",
+    "anchor": "term-signature"
+  },
+  {
+    "term": "Signature malleability",
+    "definition": "Signature malleability means a valid signature can sometimes be changed into a different-looking signature that is still valid. Systems that track signatures should account for this when detecting repeated use.",
+    "level": "builder",
+    "anchor": "term-signature-malleability"
+  },
+  {
+    "term": "Smart contract",
+    "definition": "A smart contract is a program stored and run on a blockchain. For example, the USDC contract records balances and transfers tokens.",
+    "level": "builder",
+    "anchor": "term-smart-contract"
+  },
+  {
+    "term": "Smart wallet",
+    "definition": "A smart wallet is a wallet whose rules are controlled by a smart contract. Depending on its design, it can support extra security features or recovery options.",
+    "level": "builder",
+    "anchor": "term-smart-wallet"
+  },
+  {
+    "term": "Solana",
+    "definition": "Solana is one of the blockchain networks supported by x402. Developers must choose the matching network and token when paying.",
+    "level": "builder",
+    "anchor": "term-solana"
+  },
+  {
+    "term": "Spending limit",
+    "definition": "A spending limit caps how much an agent can pay, for example per payment or per day. Source: Keep your keys safe, in the wallet and signing setup guide.",
+    "level": "builder",
+    "anchor": "term-spending-limit"
+  },
+  {
+    "term": "SSE (Server-Sent Events)",
+    "definition": "SSE lets a server send a stream of updates to a client over an open HTTP connection.",
+    "level": "builder",
+    "anchor": "term-sse-server-sent-events"
+  },
+  {
+    "term": "SSRF (server-side request forgery)",
+    "definition": "SSRF happens when an attacker tricks a server into sending requests to an unintended destination. Checking webhook addresses helps reduce this risk.",
+    "level": "builder",
+    "anchor": "term-ssrf-server-side-request-forgery"
+  },
+  {
+    "term": "TDMRep",
+    "definition": "TDMRep is a way for rights holders to state that they reserve rights over text and data mining of their content.",
+    "level": "builder",
+    "anchor": "term-tdmrep"
+  },
+  {
+    "term": "TLS",
+    "definition": "TLS encrypts the connection between a client and a server, protecting information sent between them. It is the security layer used by HTTPS.",
+    "level": "builder",
+    "anchor": "term-tls"
+  },
+  {
+    "term": "Tokenized card / network token",
+    "definition": "A tokenized card payment uses a substitute value in place of the actual card number. Network tokens are issued for this purpose by card networks, reducing exposure of the card details.",
+    "level": "builder",
+    "anchor": "term-tokenized-card-network-token"
+  },
+  {
+    "term": "Tool call",
+    "definition": "A tool call is a request from an AI application or agent to run a specific function, such as searching a catalog or looking up weather.",
+    "level": "builder",
+    "anchor": "term-tool-call"
+  },
+  {
+    "term": "TTL / Unix timestamp",
+    "definition": "TTL (time to live) is how long stored information remains valid. A Unix timestamp counts the seconds since January 1, 1970, UTC.",
+    "level": "builder",
+    "anchor": "term-ttl-unix-timestamp"
+  },
+  {
+    "term": "UCP (Universal Commerce Protocol)",
+    "definition": "UCP is an open standard launched by Google for carts, checkout and order management across AI shopping experiences.",
+    "level": "builder",
+    "anchor": "term-ucp-universal-commerce-protocol"
+  },
+  {
+    "term": "URL / URI",
+    "definition": "A URL is a web address. URI is the broader term for a standardized identifier of a resource; every URL is also a URI.",
+    "level": "builder",
+    "anchor": "term-url-uri"
+  },
+  {
+    "term": "Verifiable credential",
+    "definition": "A verifiable credential is a digital statement about someone or something that can be checked for tampering, often through a digital signature.",
+    "level": "builder",
+    "anchor": "term-verifiable-credential"
+  },
+  {
+    "term": "Visa Intelligent Commerce",
+    "definition": "Visa Intelligent Commerce is Visa's program for payments made by AI agents. Intelligent Commerce Connect coordinates connections across networks and token providers.",
+    "level": "builder",
+    "anchor": "term-visa-intelligent-commerce"
+  },
+  {
+    "term": "WAF (web application firewall)",
+    "definition": "A WAF filters web requests according to security rules and can block unwanted traffic.",
+    "level": "builder",
+    "anchor": "term-waf-web-application-firewall"
+  },
+  {
+    "term": "Watch (Harbinger)",
+    "definition": "In Harbinger, a watch is a catalog entry describing a condition, a time window, a price and delivery methods.",
+    "level": "builder",
+    "anchor": "term-watch-harbinger"
+  },
+  {
+    "term": "Web Bot Auth",
+    "definition": "Web Bot Auth lets automated web clients sign their HTTP requests so that websites can verify who sent them.",
+    "level": "builder",
+    "anchor": "term-web-bot-auth"
+  },
+  {
+    "term": "x402",
+    "definition": "x402 is an open payment protocol that uses HTTP 402. The client signs a payment authorization, often for stablecoins, and retries its request.",
+    "level": "builder",
+    "anchor": "term-x402"
+  },
+  {
+    "term": "x402 payment schemes",
+    "definition": "An x402 scheme describes how a payment is authorized and transferred. The exact scheme pays a set amount, while upto lets the buyer authorize a maximum amount.",
+    "level": "builder",
+    "anchor": "term-x402-payment-schemes"
+  },
+  {
+    "term": "x403 Harbinger",
+    "definition": "x403 Harbinger is a paid notification protocol created by our team (operator-owned). A subscriber prepays in USDC and is notified when a watched event happens.",
+    "level": "builder",
+    "anchor": "term-x403-harbinger"
+  }
+]
