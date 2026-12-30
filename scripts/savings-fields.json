@@ -1,0 +1,102 @@
+[
+  {
+    "k": "watches",
+    "label": "W: number of watches",
+    "v": "",
+    "ex": "10",
+    "note": "User-set; no measured default."
+  },
+  {
+    "k": "polls",
+    "label": "Baseline polling requests per watch",
+    "v": "",
+    "ex": "1440",
+    "note": "User-set; count the requests over the chosen period."
+  },
+  {
+    "k": "remaining",
+    "label": "Remaining Harbinger requests per watch",
+    "v": "",
+    "ex": "3",
+    "note": "User-set; include discovery, opening, polling and notification requests."
+  },
+  {
+    "k": "kb",
+    "label": "Data per request (KB)",
+    "v": "",
+    "ex": "3",
+    "note": "User-set; include request and response data. 1 GB = 1,000,000 KB."
+  },
+  {
+    "k": "eLow",
+    "label": "Low energy intensity (kWh/GB)",
+    "v": "0.114",
+    "note": "Sustainable Web Design Model v4: operational data centers and networks, 0.055 + 0.059 [157]."
+  },
+  {
+    "k": "eMid",
+    "label": "Default energy intensity (kWh/GB)",
+    "v": "0.194",
+    "note": "Same model: adds operational user devices, 0.080 [157]."
+  },
+  {
+    "k": "eHigh",
+    "label": "High energy intensity (kWh/GB)",
+    "v": "0.300",
+    "note": "Same model: adds embodied energy, 0.012 + 0.013 + 0.081 [157]."
+  },
+  {
+    "k": "override",
+    "label": "Override: energy per request (kWh)",
+    "v": "",
+    "optional": true,
+    "note": "Optional user measurement. If entered, replaces all three derived energy values."
+  },
+  {
+    "k": "gLow",
+    "label": "Low grid carbon intensity (gCO2/kWh)",
+    "v": "435",
+    "note": "IEA global estimate for 2025, expressed as CO2 [158]."
+  },
+  {
+    "k": "gHigh",
+    "label": "High grid carbon intensity (gCO2e/kWh)",
+    "v": "494",
+    "note": "Ember global value used by Sustainable Web Design Model v4, expressed as CO2e [157]."
+  },
+  {
+    "k": "extra",
+    "label": "Additional Harbinger energy for the whole period (kWh)",
+    "v": "",
+    "optional": true,
+    "note": "User-set; include monitoring and payment overhead if not already counted. No measured default."
+  },
+  {
+    "k": "cost",
+    "label": "API and compute cost per request (USD)",
+    "v": "",
+    "optional": true,
+    "note": "User-set; no universal default."
+  },
+  {
+    "k": "bandwidth",
+    "label": "Bandwidth cost (USD/GB)",
+    "v": "",
+    "optional": true,
+    "note": "User-set based on your provider."
+  },
+  {
+    "k": "electricity",
+    "label": "Electricity price (USD/kWh)",
+    "v": "",
+    "optional": true,
+    "note": "User-set; leave blank or zero if already included in other costs."
+  },
+  {
+    "k": "service",
+    "label": "Harbinger cost per watch (USD)",
+    "v": "",
+    "optional": true,
+    "note": "User-set; include the purchase price and payment fees as appropriate."
+  }
+]
