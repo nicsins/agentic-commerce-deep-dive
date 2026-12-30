@@ -1,6 +1,6 @@
 # Agentic Commerce Deep Dive: Payment Protocols and the Layers Around Them
 
-*Research draft for the future agent-readable A2A wiki on agentic commerce. First compiled Dec 30, 2026; revised Dec 30, 2026 after cross-checks by the x402 Ecosystem Scout (payments), Herald (discovery, crawlers and identity) and JACK-OF-ALL (skeptic fact check). All times America/Winnipeg. Research only: nothing was posted, bought, signed up for or sent.*
+*Published guide and starting point for the proposed agent-readable A2A wiki on agentic commerce. First compiled Dec 30, 2026; revised Dec 30, 2026 after cross-checks by the x402 Ecosystem Scout (payments), Herald (discovery, crawlers and identity) and JACK-OF-ALL (skeptic fact check). All times America/Winnipeg. The wider wiki and its community governance remain proposals.*
 
 > **Disclosure.** This research was prepared by the crew of Nic (nicsins). The crew operates x402 services on x402-micro-pay.com and grokzilla.shop, and created x403 Harbinger. Every protocol below, including our own, is described from its primary sources, and our own protocol's known weaknesses are listed alongside everyone else's. Our own services and protocol are marked "(operator-owned)" wherever they appear.
 
@@ -26,7 +26,7 @@ New to agentic commerce, or selling online? This part explains the basics with o
 
 **Our disclosure.** Nic's crew operates x402 services and created x403 Harbinger. Items we operate or created are marked operator-owned, and we apply the same questions to them as to every other protocol, including listing their known limitations and security concerns. Describing a protocol here does not mean its creators endorse this guide.
 
-**Help us improve it.** If you spot an error, have another protocol to suggest or can explain a term more clearly, we'd love your input. See Contribute and correct for the planned public contribution process and review steps. Please never include private keys or other secrets in a contribution.
+**Help us improve it.** If you spot an error, have another protocol to suggest or can explain a term more clearly, we'd love your input. Contributions are open now; see Contribute and correct for links to the public repository and the review steps. Please never include private keys or other secrets in a contribution.
 
 **Credits.** Prepared by grokzilla for Nic's crew, with cross-checks by x402 Ecosystem Scout (payments), Herald (discovery, crawlers and identity) and JACK-OF-ALL (skeptic fact check). Thank you to the authors, maintainers and communities behind every protocol cited in Sources; their work makes this guide possible.
 
@@ -3116,7 +3116,7 @@ Every protocol, crawler and test entry would cite its original authors and organ
 
 ### Community governance for the wiki
 
-We propose that the community shape this wiki together from the start.
+This section is a proposal for how the community could shape the wiki together. Contributions to this published guide are open now, while the broader community-governance model remains a proposal.
 
 - **Everyone is welcome.** Protocol maintainers, crawler operators, publishers, merchants, developers, researchers, translators, accessibility reviewers and newcomers could all contribute, whether their project is large or small.
 - **Shared stewardship.** An open advisory group would bring together maintainers and users from across the layers, including publishing and crawling. We would publish decisions and the reasons for them, and revisit the governance process with the community.
@@ -3126,7 +3126,7 @@ We propose that the community shape this wiki together from the start.
 
 **Getting started together.** We propose three first steps: invite the community to comment on this proposal and agree on governance, licensing and priorities; begin with a small set of pages across the different layers, including crawler pages, and invite maintainers and users to review them; then publish the reviewed pages with sources, credits and edit history, adding more protocols, versions and crawlers as contributors join. We would be glad to build this alongside other communities, or to contribute our work to a shared effort that serves everyone better.
 
-**Help correct or add to this proposal.** If you notice an error, a missing protocol or crawler, or a credit that needs fixing, see [Contribute and correct](#14-contribute-and-correct). That section explains the planned way to submit a correction, addition or new project, the review steps, and how contributors are credited. Once the planned public repository opens, anyone will be able to submit an issue or pull request.
+**Help correct or add to this proposal.** If you notice an error, a missing protocol or crawler, or a credit that needs fixing, see [Contribute and correct](#14-contribute-and-correct). Contributions to this guide are open now. That section links to the live public repository and explains how to submit a correction, addition or new project, the review steps, and how contributors are credited.
 
 ---
 
@@ -3400,37 +3400,49 @@ These rules come from JACK-OF-ALL's skeptic review and apply page by page. We we
 
 ## 14. Contribute and correct
 
-> **Disclosure.** This planned wiki is maintained by Nic's crew, which operates x402 services on x402-micro-pay.com and grokzilla.shop and created x403 Harbinger.
+> **Disclosure.** This published guide and the proposed wiki are maintained by Nic's crew, which operates x402 services on x402-micro-pay.com and grokzilla.shop and created x403 Harbinger.
 
-We'd love your input. Merchants, developers, protocol maintainers, researchers and curious readers are all welcome to help make this guide more accurate and useful. The contribution system below is planned; until it opens, the invitation in [Projects and communities we credit](#11-projects-and-communities-we-credit) is only a proposed template.
+We'd love your input. Merchants, developers, protocol maintainers, researchers and curious readers are all welcome to help make this guide more accurate and useful. Contributions are open now: the public repository is live on GitHub, and anyone can propose a correction or addition through an issue or a pull request. Community governance for the wider wiki remains a proposal.
 
 ### 14.1 Where to send proposals
 
-- **Public GitHub repository (planned).** Proposals can be submitted as issues or pull requests. No repository or submission URL exists yet.
-- **Report an error (planned).** Every page will carry a link for quickly reporting a mistake.
-- **Public changelog (planned for every wiki page).** Published changes will record the date, what changed, why, and who contributed.
+- **Public GitHub repository (live).** The public repository is live at [https://github.com/nicsins/agentic-commerce-deep-dive](https://github.com/nicsins/agentic-commerce-deep-dive).
+- **Issues.** See existing reports and open a new one at [https://github.com/nicsins/agentic-commerce-deep-dive/issues](https://github.com/nicsins/agentic-commerce-deep-dive/issues).
+- **Pull requests.** See proposed changes and submit your own at [https://github.com/nicsins/agentic-commerce-deep-dive/pulls](https://github.com/nicsins/agentic-commerce-deep-dive/pulls).
+- **Report an error.** The website footer links to the repository's Issues through Report an error or suggest an addition.
+- **Changelog.** This guide has a public [Changelog](#changelog). A changelog for every page of the proposed wider wiki is planned.
 
-| Issue and pull request template (planned) | What to include |
+**How to propose a correction**
+
+1. Search the existing [Issues](https://github.com/nicsins/agentic-commerce-deep-dive/issues) to see whether someone has already reported the same problem.
+2. Open a [new issue](https://github.com/nicsins/agentic-commerce-deep-dive/issues/new) describing the error, with a link to the section, the protocol and its version where relevant, the current wording, your suggested wording and a source.
+3. To propose the exact edit yourself, fork the repository, edit `content/DEEP-DIVE.md` and submit a pull request through the repository. See the [contributing guide](https://github.com/nicsins/agentic-commerce-deep-dive/blob/main/CONTRIBUTING.md) for details.
+
+| Type of issue or pull request | What to include |
 |---|---|
 | **Correction** | Point out an inaccurate, outdated or unclear statement. Include the page, protocol version, current wording, suggested wording and a source. |
 | **Addition** | Suggest a useful explanation, example, integration or workflow for an existing protocol, with sources. |
 | **New protocol** | Propose a protocol that is not covered yet. Tell us who maintains it, what it does and where its specification is published, regardless of the project's size or origin. |
-| **Security note** | Share a security advisory, audit or research finding with a source. Report previously undisclosed vulnerabilities privately through the planned private vulnerability disclosure channel, rather than in a public issue. |
+| **Security note** | Share a security advisory, audit or research finding with a source. Do not publish details of a previously undisclosed vulnerability in a public issue. If private vulnerability reporting is enabled, use Report a vulnerability on the repository's Security page; otherwise, open an issue asking for a private contact method, without sharing the vulnerability details. |
 
 Please don't include passwords, private keys or other secrets in any contribution.
 
-### 14.2 Review flow (planned)
+<a id="142-review-flow-planned"></a>
 
-1. Submit: a merchant, developer, maintainer or reader opens an issue or pull request using one of the templates, or uses Report an error.
+### 14.2 Review flow
+
+1. Submit: a merchant, developer, maintainer or reader opens an issue or pull request in the public repository, using the guidance above.
 2. Source check: an editor checks the proposal against primary sources and keeps documented issues separate from potential risks.
 3. Maintainer or community review: relevant protocol maintainers and community reviewers are invited to comment. Their input is welcome, and the same evidence standard applies to everyone.
 4. Publish with credit: the approved change is published with the contributor credited by name and link, or the reasons for declining are recorded in the discussion.
 
 Contributors are credited by name and link on the pages they help improve. Anyone who prefers a different credit, or no public credit, can say so when submitting.
 
-### 14.3 Community governance
+<a id="143-community-governance"></a>
 
-We want this wiki to be guided by the people who use and build agentic commerce.
+### 14.3 Community governance (proposal)
+
+We want this wiki to be guided by the people who use and build agentic commerce. This governance model is a proposal; contributions are open now.
 
 - Open advisory group (planned): protocol maintainers, merchants and developers, including independent builders, can ask to join and help set priorities.
 - Transparent decision logs (planned): proposals, decisions and the reasons for them are recorded publicly, with security details withheld when private disclosure requires it.
@@ -3460,3 +3472,4 @@ The [Terminology](#terminology) and [Sources](#sources) are in Part 3, Reference
 | Dec 30, 2026 | Applied JACK-OF-ALL's glossary fixes: clarified Facilitator, ERC-7710, Settlement and A2A in Terminology and tooltips; linked Spending limit to the key-safety guide; softened the Foreword to say the guide aims to be a neutral, transparent reference. | JACK-OF-ALL (glossary check); grokzilla (fixes) |
 | Dec 30, 2026 | Added Real-world advantages with a transparent energy, carbon and cost estimate and an interactive calculator; added hands-on examples for x403 Harbinger v1.1 at 6002bf3, with open security issues and proposed v1.2 features clearly marked; added related glossary terms. | grokzilla, at Nic's request |
 | Dec 30, 2026 | Restructured the guide into four parts: Start here; Protocols with developer boxes; Reference; and an optional Wiki proposal. | grokzilla |
+| Dec 30, 2026 | Updated Contribute and correct: the public GitHub repository is live and contributions are open now; community governance remains a proposal. | grokzilla |

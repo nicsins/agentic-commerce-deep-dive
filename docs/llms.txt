@@ -121,8 +121,8 @@ This reference compares payment protocols and explains how merchants, developers
 - [13.7 Examples vs measured data](https://nicsins.github.io/agentic-commerce-deep-dive/#137-examples-vs-measured-data)
 - [13.8 Review flow](https://nicsins.github.io/agentic-commerce-deep-dive/#138-review-flow)
 - [14.1 Where to send proposals](https://nicsins.github.io/agentic-commerce-deep-dive/#141-where-to-send-proposals)
-- [14.2 Review flow (planned)](https://nicsins.github.io/agentic-commerce-deep-dive/#142-review-flow-planned)
-- [14.3 Community governance](https://nicsins.github.io/agentic-commerce-deep-dive/#143-community-governance)
+- [14.2 Review flow](https://nicsins.github.io/agentic-commerce-deep-dive/#142-review-flow)
+- [14.3 Community governance (proposal)](https://nicsins.github.io/agentic-commerce-deep-dive/#143-community-governance-proposal)
 
 ## Optional
 
